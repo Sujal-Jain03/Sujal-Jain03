@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00B8A9&height=220&section=header&text=Sujal%20Jain&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineer%20%7C%20GenAI%20Builder&descSize=20&descAlignY=62" alt="Sujal Jain — ML Engineer" />
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;GenAI+%26+RAG+Builder;Retrieval+%7C+Computer+Vision+%7C+NLP;B.Tech+%E2%80%94+DTU%2C+New+Delhi"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;GenAI+%26+RAG+Builder;Retrieval+%7C+Computer+Vision+%7C+NLP;B.Tech+%E2%80%94+DTU%2C+New+Delhi" alt="Typing SVG" /></a>
+<a href="https://readme-typing-svg.demolab.com?langs_count=8font=Fira+Code&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;GenAI+%26+RAG+Builder;Retrieval+%7C+Computer+Vision+%7C+NLP;B.Tech+%E2%80%94+DTU%2C+New+Delhi"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;GenAI+%26+RAG+Builder;Retrieval+%7C+Computer+Vision+%7C+NLP;B.Tech+%E2%80%94+DTU%2C+New+Delhi" alt="Typing SVG" /></a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Sujal-Jain03&style=flat-square&color=6C5CE7" alt="Profile views" />
@@ -74,7 +74,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sujal-Jain03&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sujal-Jain03&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=Jupyter%20Notebook" alt="Top languages" />
 </p>
 
 <p align="center">
