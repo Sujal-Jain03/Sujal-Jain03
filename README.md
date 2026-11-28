@@ -78,7 +78,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sujal-Jain03&theme=react-dark&hide_border=true&area=true" alt="Activity graph" />
 </p>
 
 ## 🐍 Contribution Snake
